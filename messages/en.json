@@ -1,0 +1,21 @@
+{
+  "HomePage": {
+    "title": "Next.js 16 Starter",
+    "subtitle": "Project Setup",
+    "features": {
+      "nextjs": "Next.js 16 (Active LTS)",
+      "react": "React 19.2.2 (Latest Stable)",
+      "typescript": "TypeScript 5.7",
+      "tailwind": "Tailwind CSS 4.1",
+      "biome": "Biome + Husky",
+      "appRouter": "App Router"
+    },
+    "cta": "Get started with npm install!",
+    "switchLanguage": "Switch Language"
+  },
+  "Navigation": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact"
+  }
+}
