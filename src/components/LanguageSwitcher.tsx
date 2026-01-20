@@ -8,7 +8,7 @@ export default function LanguageSwitcher() {
   const router = useRouter();
   const pathname = usePathname();
 
-  const handleChange = (newLocale: string) => {
+  const handleChange = (newLocale: "ko" | "en") => {
     router.replace(pathname, { locale: newLocale });
   };
 
