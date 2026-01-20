@@ -19,6 +19,7 @@
     "rules": {
       "recommended": true,
       "suspicious": {
+        "noExplicitAny": "error",
         "noUnknownAtRules": "off"
       }
     },
