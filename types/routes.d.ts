@@ -14,7 +14,7 @@ type Routes =
   | RewriteRoutes;
 
 interface ParamMap {
-  "/": {};
+  "/": { locale: "ko" | "en" };
 }
 
 export type ParamsOf<Route extends Routes> = ParamMap[Route];
