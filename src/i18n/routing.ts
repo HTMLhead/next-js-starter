@@ -6,7 +6,7 @@ export const routing = defineRouting({
   defaultLocale: "ko",
 
   localePrefix: "always",
-}) as any;
+});
 
 // 타입 안전한 네비게이션 함수
 export const { Link, redirect, usePathname, useRouter } =
